@@ -56,6 +56,7 @@
     <img src="assets/light/h-work.svg" alt="Selected work" width="100%">
   </picture>
 </p>
+
 <p align="center">
   <a href="https://github.com/Kavin-JS/RagForge"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/proj-rag.svg">
@@ -82,6 +83,7 @@
     <img src="assets/light/proj-transport.svg" alt="TransportSense" width="49%">
   </picture></a>
 </p>
+
 <p align="center">
   <a href="https://github.com/Kavin-JS/Real-Time-Recommendation-System"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-recsys.svg">
@@ -131,7 +133,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.svg">
-    <img src="assets/light/experience.svg" alt="Experience: Prompt Engineering Intern at SkillCraft Technology (Jan 2026 to Feb 2026): wrote deterministic prompts with constraints and roles, designed prompts that turn unstructured text into reliable JSON, built an interview bot, a tutoring agent and a task assistant, and measured output consistency. PR Lead at AMCFOSS: club communications, sponsorship outreach and partnership materials. B.Tech Computer Science and Engineering, third year, at Amrita Vishwa Vidyapeetham, Chennai." width="100%">
+    <img src="assets/light/experience.svg" alt="Experience: PR Lead at AMCFOSS (Jun 2026 to now); Prompt Engineering Intern at SkillCraft Technology (Jan 2026 to Feb 2026): wrote deterministic prompts with constraints and roles, designed prompts that turn unstructured text into reliable JSON, built an interview bot, a tutoring agent and a task assistant, and measured output consistency; B.Tech Computer Science and Engineering, third year, at Amrita Vishwa Vidyapeetham, Chennai (CGPA 8.02)." width="100%">
   </picture>
 </p>
 
@@ -201,7 +203,7 @@ Computer science student at Amrita Vishwa Vidyapeetham, Chennai. I build AI pipe
 
 **Selected work:** [RagForge](https://github.com/Kavin-JS/RagForge) · [AIKA](https://github.com/Kavin-JS/AIKA) · [BLE Classroom Presence](https://github.com/Kavin-JS/BLE-Classroom-Presence) · [Voice Wake-Word System](https://github.com/Kavin-JS/Voice-Wake-Word-System) · [GrovX](https://github.com/Kavin-JS/GrovX) · [TransportSense](https://github.com/Kavin-JS/TransportSense) · [Real-Time Recommendation System](https://github.com/Kavin-JS/Real-Time-Recommendation-System) · [AMLC26](https://github.com/Kavin-JS/AMLC26) · [ShonoWear](https://github.com/Kavin-JS/Shonowear-Ver4.0) · [DSA in C](https://github.com/Kavin-JS/Data_Structures_and_Algorithms)
 
-**Experience:** Prompt Engineering Intern, SkillCraft Technology (Jan 2026 – Feb 2026). PR Lead, AMCFOSS.
+**Experience:** PR Lead, AMCFOSS (Jun 2026 – now). Prompt Engineering Intern, SkillCraft Technology (Jan 2026 – Feb 2026). B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham (Aug 2024 – now, CGPA 8.02).
 
 **Skills:** Python, C (strongest); Java, Haskell, JavaScript, SQL, Bash, Git, Linux; learning C++ and modern web development.
 
