@@ -6,6 +6,13 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/marquee.svg">
+    <img src="assets/light/marquee.svg" alt="Python, C, FastAPI, React, RAG, LLM workflows, ESP32, BLE, PostgreSQL, Docker, Haskell, LeetCode" width="100%">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/kavinjs/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/link-linkedin.svg">
     <img src="assets/light/link-linkedin.svg" alt="Linkedin: linkedin.com/in/kavinjs" width="24%">
@@ -33,8 +40,21 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/now.svg">
+    <img src="assets/light/now.svg" alt="Terminal: whoami, kavin js, computer science student at Amrita, Chennai. Now building AIKA and StyleMind AI, learning C++ and modern web development, open to SDE internships, placement and open source." width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/h-glance.svg">
     <img src="assets/light/h-glance.svg" alt="At a glance" width="100%">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/numbers.svg">
+    <img src="assets/light/numbers.svg" alt="8.02 CGPA, 105 LeetCode problems solved, 8 case studies each with a lab, 22 public repositories" width="100%">
   </picture>
 </p>
 <p align="center">
