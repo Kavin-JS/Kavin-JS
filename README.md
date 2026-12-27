@@ -107,9 +107,9 @@
 <p align="center">
   <a href="https://github.com/Kavin-JS/RecAccel"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-recsys.svg">
-    <img src="assets/light/mini-recsys.svg" alt="RecAccel: Deep learning, heuristic ranking" width="32.5%">
+    <img src="assets/light/mini-recsys.svg" alt="RecAccel: Compresses recommendation models within an accuracy limit" width="32.5%">
   </picture></a>
-  <a href="https://github.com/Kavin-JS/AMLC26"><picture>
+  <a href="https://github.com/Kavin-JS/Hackathons-and-Events"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-amlc.svg">
     <img src="assets/light/mini-amlc.svg" alt="AMLC26: Entity resolution, Unstop ML" width="32.5%">
   </picture></a>
@@ -121,11 +121,11 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-portfolio.svg">
     <img src="assets/light/mini-portfolio.svg" alt="Portfolio: kavinjs.me" width="32.5%">
   </picture></a>
-  <a href="https://github.com/Kavin-JS/Shonowear-Ver4.0"><picture>
+  <a href="https://github.com/Kavin-JS/ShonoWear"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-shono.svg">
-    <img src="assets/light/mini-shono.svg" alt="ShonoWear v4.0: Streetwear storefront front end" width="32.5%">
+    <img src="assets/light/mini-shono.svg" alt="ShonoWear: Online fashion store for India" width="32.5%">
   </picture></a>
-  <a href="https://github.com/Kavin-JS/Data_Structures_and_Algorithms"><picture>
+  <a href="https://github.com/Kavin-JS/Amrita-CSE-Coursework/tree/main/Data_Structures_and_Algorithms"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-dsa.svg">
     <img src="assets/light/mini-dsa.svg" alt="DSA in C: Data structures and algorithms" width="32.5%">
   </picture></a>
@@ -221,7 +221,7 @@ Computer science student at Amrita Vishwa Vidyapeetham, Chennai. I build AI pipe
 
 [LinkedIn](https://www.linkedin.com/in/kavinjs/) · [Portfolio](https://kavinjs.me) · [LeetCode](https://leetcode.com/u/kavinjs/) · [Email](mailto:kavinjs.dev@gmail.com)
 
-**Selected work:** [RagForge](https://github.com/Kavin-JS/RagForge) · [AIKA](https://github.com/Kavin-JS/AIKA) · [BLE Classroom Presence](https://github.com/Kavin-JS/BLE-Classroom-Presence) · [HeyAstra](https://github.com/Kavin-JS/HeyAstra) · [GrovX](https://github.com/Kavin-JS/GrovX) · [TransportSense](https://github.com/Kavin-JS/TransportSense) · [RecAccel](https://github.com/Kavin-JS/RecAccel) · [AMLC26](https://github.com/Kavin-JS/AMLC26) · [ShonoWear](https://github.com/Kavin-JS/Shonowear-Ver4.0) · [DSA in C](https://github.com/Kavin-JS/Data_Structures_and_Algorithms)
+**Selected work:** [RagForge](https://github.com/Kavin-JS/RagForge) · [AIKA](https://github.com/Kavin-JS/AIKA) · [BLE Classroom Presence](https://github.com/Kavin-JS/BLE-Classroom-Presence) · [HeyAstra](https://github.com/Kavin-JS/HeyAstra) · [GrovX](https://github.com/Kavin-JS/GrovX) · [TransportSense](https://github.com/Kavin-JS/TransportSense) · [RecAccel](https://github.com/Kavin-JS/RecAccel) · [AMLC26](https://github.com/Kavin-JS/Hackathons-and-Events) · [ShonoWear](https://github.com/Kavin-JS/ShonoWear) · [DSA in C](https://github.com/Kavin-JS/Amrita-CSE-Coursework/tree/main/Data_Structures_and_Algorithms)
 
 **Experience:** PR Lead, AMCFOSS (Jun 2026 – now). Prompt Engineering Intern, SkillCraft Technology (Jan 2026 – Feb 2026). B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham (Aug 2024 – now, CGPA 8.02).
 
