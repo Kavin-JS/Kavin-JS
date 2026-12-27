@@ -28,7 +28,7 @@ SNAPSHOT_GH = dict(
     recent=[
         ("BLE-Classroom-Presence", "Multi-node BLE classroom presence verification using ESP32, RSSI observations and rule-based checks", "2026-09-29T04:43:36Z", "HTML", "#e34c26"),
         ("kavin-js.github.io", "Personal portfolio website: B.Tech CSE, Amrita Vishwa Vidyapeetham", "2026-09-27T16:51:00Z", "HTML", "#e34c26"),
-        ("Real-Time-Recommendation-System", "Deep learning-based real-time recommendation system with heuristic ranking", "2026-09-27T07:09:42Z", None, "#8b949e"),
+        ("RecAccel", "Deep learning-based real-time recommendation system with heuristic ranking", "2026-09-27T07:09:42Z", None, "#8b949e"),
         ("AIKA", "AI Knowledge System: modular assistant for knowledge, tasks, reasoning and interaction", "2026-09-27T06:33:15Z", "JavaScript", "#f1e05a"),
         ("RagForge", "Production-grade RAG pipeline: hybrid retrieval, cross-encoder reranking, adaptive routing", "2026-09-27T05:53:13Z", "Python", "#3572A5"),
         ("AMLC26", "Business Entity Resolution: Unstop ML Challenge", "2026-09-26T13:37:24Z", "Python", "#3572A5"),

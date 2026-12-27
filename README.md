@@ -90,9 +90,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/proj-ble.svg">
     <img src="assets/light/proj-ble.svg" alt="BLE Classroom Presence" width="49%">
   </picture></a>
-  <a href="https://github.com/Kavin-JS/Voice-Wake-Word-System"><picture>
+  <a href="https://github.com/Kavin-JS/HeyAstra"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/proj-voice.svg">
-    <img src="assets/light/proj-voice.svg" alt="Voice Wake-Word System" width="49%">
+    <img src="assets/light/proj-voice.svg" alt="HeyAstra" width="49%">
   </picture></a>
   <a href="https://github.com/Kavin-JS/GrovX"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/proj-grovx.svg">
@@ -105,9 +105,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kavin-JS/Real-Time-Recommendation-System"><picture>
+  <a href="https://github.com/Kavin-JS/RecAccel"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-recsys.svg">
-    <img src="assets/light/mini-recsys.svg" alt="Real-Time Recommender: Deep learning, heuristic ranking" width="32.5%">
+    <img src="assets/light/mini-recsys.svg" alt="RecAccel: Deep learning, heuristic ranking" width="32.5%">
   </picture></a>
   <a href="https://github.com/Kavin-JS/AMLC26"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dark/mini-amlc.svg">
@@ -221,7 +221,7 @@ Computer science student at Amrita Vishwa Vidyapeetham, Chennai. I build AI pipe
 
 [LinkedIn](https://www.linkedin.com/in/kavinjs/) · [Portfolio](https://kavinjs.me) · [LeetCode](https://leetcode.com/u/kavinjs/) · [Email](mailto:kavinjs.dev@gmail.com)
 
-**Selected work:** [RagForge](https://github.com/Kavin-JS/RagForge) · [AIKA](https://github.com/Kavin-JS/AIKA) · [BLE Classroom Presence](https://github.com/Kavin-JS/BLE-Classroom-Presence) · [Voice Wake-Word System](https://github.com/Kavin-JS/Voice-Wake-Word-System) · [GrovX](https://github.com/Kavin-JS/GrovX) · [TransportSense](https://github.com/Kavin-JS/TransportSense) · [Real-Time Recommendation System](https://github.com/Kavin-JS/Real-Time-Recommendation-System) · [AMLC26](https://github.com/Kavin-JS/AMLC26) · [ShonoWear](https://github.com/Kavin-JS/Shonowear-Ver4.0) · [DSA in C](https://github.com/Kavin-JS/Data_Structures_and_Algorithms)
+**Selected work:** [RagForge](https://github.com/Kavin-JS/RagForge) · [AIKA](https://github.com/Kavin-JS/AIKA) · [BLE Classroom Presence](https://github.com/Kavin-JS/BLE-Classroom-Presence) · [HeyAstra](https://github.com/Kavin-JS/HeyAstra) · [GrovX](https://github.com/Kavin-JS/GrovX) · [TransportSense](https://github.com/Kavin-JS/TransportSense) · [RecAccel](https://github.com/Kavin-JS/RecAccel) · [AMLC26](https://github.com/Kavin-JS/AMLC26) · [ShonoWear](https://github.com/Kavin-JS/Shonowear-Ver4.0) · [DSA in C](https://github.com/Kavin-JS/Data_Structures_and_Algorithms)
 
 **Experience:** PR Lead, AMCFOSS (Jun 2026 – now). Prompt Engineering Intern, SkillCraft Technology (Jan 2026 – Feb 2026). B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham (Aug 2024 – now, CGPA 8.02).
 
