@@ -24,7 +24,7 @@ Third-year Computer Science student at Amrita Vishwa Vidyapeetham, Chennai (clas
 - Combines FAISS and BM25 search, then reranks the results with a cross-encoder before the LLM answers
 - Includes a 206-document corpus, 200 test queries and a dense-only baseline to compare against
 
-`Python` `FAISS` `BM25` `sentence-transformers` `Claude API`
+`Python` `FAISS` `BM25` `sentence-transformers` `LLM API`
 
 ### [ShonoWear](https://github.com/Kavin-JS/ShonoWear): online fashion store for India · [Live](https://shop.kavinjs.me)
 
