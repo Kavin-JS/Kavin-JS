@@ -12,6 +12,14 @@ Third-year Computer Science student at Amrita Vishwa Vidyapeetham, Chennai (clas
 
 ## Featured projects
 
+### [Night delivery analyst](https://github.com/Kavin-JS/night-analyst): an AI agent for business questions
+
+- Answers questions such as "Should we stop nights in Hyderabad?" by choosing a SQL query, experiment result or simulation
+- Code runs every calculation and withholds any answer containing a figure the results don't back up
+- Got 30 of 32 test questions right in each of three runs (keyword matching: 19)
+
+`Python` `LLM tool calling` `DuckDB` `Streamlit` `pytest`
+
 ### [RecAccel](https://github.com/Kavin-JS/RecAccel): smaller recommendation models within an accuracy limit
 
 - Cut a recommender's compute (dense FLOPs) by 75% and its parameters by 48%, for a loss of 0.010 Hit Rate@10 and 0.014 NDCG@10
